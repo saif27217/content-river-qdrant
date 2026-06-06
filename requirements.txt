@@ -1,0 +1,4 @@
+qdrant-client>=1.7.0
+nomic>=3.0.0
+urllib3>=2.0.0
+cairosvg>=2.7.0

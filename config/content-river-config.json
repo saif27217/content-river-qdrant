@@ -1,0 +1,37 @@
+{
+  "_comment": "Content River — Rotating Keyword Pool",
+  "_edit_me": "Add or remove keywords below. Script picks 3 per day in rotation. Edit this file and the cron picks it up next run.",
+
+  "keywords": [
+    "biochemistry clinical diagnostics",
+    "liver function enzymes biomarkers",
+    "lipid metabolism cardiovascular",
+    "protein structure function",
+    "enzyme kinetics inhibition",
+    "molecular diagnostics PCR sequencing",
+    "metabolic pathways regulation",
+    "clinical laboratory biomarkers",
+    "proteomics mass spectrometry",
+    "metabolomics clinical applications",
+    "oxidative stress antioxidants",
+    "cellular signaling pathways",
+    "drug metabolism pharmacokinetics",
+    "amino acid analysis clinical",
+    "nucleic acid biochemistry diagnostics",
+    "vitamin metabolism deficiency",
+    "sports medicine exercise physiology",
+    "clinical pathology reference ranges",
+    "immunoassay techniques automation",
+    "point of care diagnostics",
+    "clinical chemistry analytes",
+    "electrolyte acid base balance",
+    "endocrine hormone assays",
+    "hematology coagulation studies"
+  ],
+
+  "papers_per_keyword": 3,
+  "recency_days": 90,
+  "target_collection": "updates-v1",
+  "tag": "literature",
+  "telegram_brief": true
+}
